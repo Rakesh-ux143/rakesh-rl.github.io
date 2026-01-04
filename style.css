@@ -45,8 +45,15 @@ section {
   margin-bottom: 15px;
 }
 
+/* GLOBAL HIGHLIGHT (Yellow) */
 .highlight {
   color: #ffeb3b;
+  font-weight: bold;
+}
+
+/* ABOUT HIGHLIGHT (BLACK) */
+.about-highlight {
+  color: #000;
   font-weight: bold;
 }
 
@@ -60,7 +67,7 @@ h2 {
 /* TEXT */
 p, li {
   font-size: 0.9rem;
-  line-height: 1.4;
+  line-height: 1.5;
 }
 
 /* SECTION BACKGROUNDS */
