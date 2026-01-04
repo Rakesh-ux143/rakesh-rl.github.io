@@ -11,6 +11,7 @@ body {
   line-height: 1.6;
   background-color: #f4f4f9;
   color: #333;
+  scroll-behavior: smooth;
 }
 
 /* Container */
@@ -19,6 +20,15 @@ body {
   max-width: 1000px;
   margin: auto;
   padding: 40px 0;
+}
+
+/* Full-screen sections */
+section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  scroll-snap-align: start;
 }
 
 /* Hero Scene */
@@ -37,7 +47,7 @@ body {
 }
 
 .hero-container .profile-pic {
-  width: 180px;              /* larger size */
+  width: 180px;
   height: 180px;
   border-radius: 50%;
   border: 4px solid #fff;
@@ -46,16 +56,14 @@ body {
   transition: transform 0.3s;
 }
 
-/* Optional hover effect */
 .hero-container .profile-pic:hover {
   transform: scale(1.05);
 }
 
-/* Highlight text */
 .hero-container .highlight {
   font-size: 1.3rem;
   font-weight: bold;
-  color: #ffeb3b;        /* bright yellow */
+  color: #ffeb3b;
   margin: 10px 0;
   text-shadow: 1px 1px 4px #000;
 }
@@ -122,7 +130,7 @@ ul {
   padding-left: 20px;
 }
 
-/* Alternate section background for readability */
+/* Alternate section background */
 #skills, #projects, #certifications, #achievements {
   background: #f4f4f9;
 }
