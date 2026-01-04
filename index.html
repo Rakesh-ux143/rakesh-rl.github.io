@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Rakesh R L | Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -30,9 +31,9 @@
       <br><br>
       I quickly grasp complex engineering concepts, adapt seamlessly to emerging technologies, and deliver precise, optimized, and efficient solutions.
       <br><br>
-      Driven by logical thinking and structured problem-solving, I enjoy transforming innovative ideas into impactful real-world implementations. I possess a strong foundation in hardware–software integration, design optimization, and system-level thinking.
+      Driven by logical thinking and structured problem-solving, I enjoy transforming innovative ideas into impactful real-world implementations.
       <br><br>
-      With a passion for continuous learning and technical excellence, I aim to design reliable, scalable, and performance-driven solutions that create measurable value in advanced electronic systems.
+      With a passion for continuous learning and technical excellence, I aim to design reliable, scalable, and performance-driven solutions.
     </p>
   </div>
 </section>
@@ -47,7 +48,7 @@
       <p>SSLC – 90.08%</p>
       <ul>
         <li>🏆 School Topper & Best Student</li>
-        <li>🏆 Academic achievement featured in newspaper</li>
+        <li>🏆 Featured in newspaper</li>
       </ul>
     </div>
 
@@ -56,8 +57,7 @@
       <p>PCMB – 98.04%</p>
       <ul>
         <li>🏆 Residential College Topper</li>
-        <li>🏆 100/100 in Physics, Chemistry, Maths, Kannada</li>
-        <li>🏆 Best Student Award</li>
+        <li>🏆 100/100 in multiple subjects</li>
       </ul>
     </div>
 
@@ -65,8 +65,8 @@
       <h3>AMC Engineering College</h3>
       <p>B.E – ECE | CGPA: 8.9</p>
       <ul>
-        <li>🏆 Department Topper – 1st Semester</li>
-        <li>🏆 IEEE, IETE & TechTantra Member</li>
+        <li>🏆 Department Topper</li>
+        <li>🏆 IEEE, IETE Member</li>
       </ul>
     </div>
   </div>
@@ -80,25 +80,24 @@
     <div class="exp-card">
       <h3>Suprajit Engineering Ltd</h3>
       <ul>
-        <li>Embedded C firmware development & debugging</li>
-        <li>I2C, SPI & CAN protocol implementation</li>
-        <li>Instrument cluster & LCD module integration</li>
+        <li>Embedded C development</li>
+        <li>I2C, SPI, CAN protocols</li>
       </ul>
     </div>
 
     <div class="exp-card">
       <h3>Greaves Electric Mobility</h3>
       <ul>
-        <li>EV homologation & regulatory validation</li>
-        <li>2W & 3W electric vehicle platforms</li>
+        <li>EV homologation</li>
+        <li>2W & 3W platforms</li>
       </ul>
     </div>
 
     <div class="exp-card">
       <h3>Bharat Electronics Limited</h3>
       <ul>
-        <li>RTL coding, linting & verification</li>
-        <li>ASIC flow & CMOS circuit exposure</li>
+        <li>RTL coding & linting</li>
+        <li>ASIC flow exposure</li>
       </ul>
     </div>
   </div>
@@ -110,20 +109,18 @@
     <h2>Projects</h2>
 
     <div class="project-card">
-      <h3>ECG & Temperature Monitoring Device</h3>
+      <h3>ECG & Temperature Monitoring</h3>
       <ul>
-        <li>Real-time health monitoring system</li>
-        <li>ECG & body temperature acquisition</li>
-        <li>IoT-based cloud alerts</li>
+        <li>Real-time monitoring</li>
+        <li>IoT cloud alerts</li>
       </ul>
     </div>
 
     <div class="project-card">
-      <h3>RFID-based Smart Vending Machine</h3>
+      <h3>RFID Smart Vending Machine</h3>
       <ul>
-        <li>Cashless vending using Arduino</li>
-        <li>Secure RFID authentication</li>
-        <li>Automated inventory tracking</li>
+        <li>Cashless system</li>
+        <li>Inventory automation</li>
       </ul>
     </div>
   </div>
@@ -134,9 +131,8 @@
   <div class="container">
     <h2>Achievements</h2>
     <ul>
-      <li>🏆 36 additions in 15 seconds – Human Calculator</li>
+      <li>🏆 Human Calculator – 36 additions in 15 seconds</li>
       <li>🏆 National Rural IT Quiz – TCS</li>
-      <li>🏆 VTU Intercollegiate Chess Player</li>
     </ul>
   </div>
 </section>
@@ -147,8 +143,7 @@
     <h2>Certifications</h2>
     <ul>
       <li>✔ NPTEL – Physical Verification</li>
-      <li>✔ RTL Linting & Verification</li>
-      <li>✔ Embedded Systems & IoT</li>
+      <li>✔ RTL Verification</li>
     </ul>
   </div>
 </section>
@@ -158,50 +153,35 @@
   <div class="container">
     <h2>Hobbies & Interests</h2>
     <ul>
-      <li>Advanced mental mathematics</li>
-      <li>Competitive chess</li>
-      <li>Scientific & mythological reading</li>
+      <li>Mental mathematics</li>
+      <li>Chess</li>
     </ul>
   </div>
 </section>
+
+<!-- NAVIGATION ARROWS -->
+<div class="nav-arrows">
+  <button id="upBtn">⬆️</button>
+  <button id="downBtn">⬇️</button>
+</div>
 
 <script>
 const slides = document.querySelectorAll(".slide");
 let index = 0;
 
-function goToSlide(i) {
+function goTo(i) {
   index = Math.max(0, Math.min(i, slides.length - 1));
   slides[index].scrollIntoView({ behavior: "smooth" });
 }
 
-/* DESKTOP KEYS */
-document.addEventListener("keydown", e => {
-  if (e.key === "Enter" || e.key === "ArrowDown") {
-    goToSlide(index + 1);
-  }
-  if (e.key === "Backspace" || e.key === "ArrowUp") {
-    goToSlide(index - 1);
-  }
+document.getElementById("downBtn").addEventListener("click", () => {
+  goTo(index + 1);
 });
 
-/* MOBILE SWIPE */
-let startY = 0;
-
-document.addEventListener("touchstart", e => {
-  startY = e.touches[0].clientY;
-}, { passive: true });
-
-document.addEventListener("touchend", e => {
-  const endY = e.changedTouches[0].clientY;
-  const diff = startY - endY;
-
-  if (diff > 60) {
-    goToSlide(index + 1); // swipe up
-  } else if (diff < -60) {
-    goToSlide(index - 1); // swipe down
-  }
-}, { passive: true });
+document.getElementById("upBtn").addEventListener("click", () => {
+  goTo(index - 1);
+});
 </script>
 
-
-
+</body>
+</html>
