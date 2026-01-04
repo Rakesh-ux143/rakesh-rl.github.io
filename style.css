@@ -45,13 +45,12 @@ section {
   margin-bottom: 15px;
 }
 
-/* GLOBAL HIGHLIGHT (Yellow) */
+/* HIGHLIGHTS */
 .highlight {
   color: #ffeb3b;
   font-weight: bold;
 }
 
-/* ABOUT HIGHLIGHT (BLACK) */
 .about-highlight {
   color: #000;
   font-weight: bold;
@@ -70,7 +69,7 @@ p, li {
   line-height: 1.5;
 }
 
-/* SECTION BACKGROUNDS */
+/* SECTION COLORS */
 .about { background: #f1f8ff; }
 .education { background: #eef2ff; }
 .experience { background: #f1f8e9; }
@@ -89,11 +88,38 @@ p, li {
   border-radius: 8px;
 }
 
-/* LISTS */
+/* LIST */
 ul {
   list-style: none;
 }
 
 ul li {
   margin-bottom: 6px;
+}
+
+/* NAV ARROWS */
+.nav-arrows {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 999;
+}
+
+.nav-arrows button {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: none;
+  background: #2575fc;
+  color: #fff;
+  font-size: 22px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+
+.nav-arrows button:active {
+  transform: scale(0.9);
 }
