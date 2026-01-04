@@ -11,11 +11,15 @@ body {
   color: #ffffff;
 }
 
+/* SECTIONS */
 section {
-  height: 100vh;
+  min-height: 100vh;            /* allow slides to grow if content is long */
   display: flex;
   justify-content: center;
-  align-items: center;
+  align-items: flex-start;      /* top align content for scroll */
+  padding: 40px 20px;           /* spacing inside slides */
+  overflow-y: auto;             /* scroll if content overflows */
+  scroll-behavior: smooth;
 }
 
 /* CONTAINERS */
@@ -53,7 +57,7 @@ section {
 }
 
 .about-highlight {
-  color: #000000;   /* BLACK as you requested */
+  color: #000000;   /* BLACK as requested */
   font-weight: bold;
 }
 
@@ -91,6 +95,7 @@ p, li {
   padding: 14px;
   margin-bottom: 12px;
   border-radius: 10px;
+  width: 100%;
 }
 
 /* FIX TEXT INSIDE CARDS */
@@ -137,4 +142,14 @@ ul li {
 
 .nav-arrows button:active {
   transform: scale(0.9);
+}
+
+/* SCROLLBAR STYLE (Optional: makes scroll look clean) */
+section::-webkit-scrollbar {
+  width: 8px;
+}
+
+section::-webkit-scrollbar-thumb {
+  background-color: rgba(255,255,255,0.3);
+  border-radius: 4px;
 }
