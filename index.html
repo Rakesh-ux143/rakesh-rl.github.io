@@ -12,7 +12,7 @@
   <div class="hero-container">
     <img src="profile.jpeg" class="profile-pic">
     <h1>Rakesh R L</h1>
-    <p>Electronics & Communication Engineer</p>
+    <p>Electronics & Communication Engineer | Embedded Software Engineer | VLSI Enthusiast</p>
     <p class="highlight">Human Calculator</p>
   </div>
 </section>
@@ -22,14 +22,17 @@
   <div class="container narrow">
     <h2>About Me</h2>
     <p class="about-text">
-      I am a <span class="highlight">highly analytical</span> and 
-      <span class="highlight">fast-learning</span> Electronics and Communication Engineer with expertise in 
-      <span class="highlight">VLSI</span>, 
-      <span class="highlight">Embedded Systems</span>, and 
-      <span class="highlight">IoT</span>.  
-      I quickly grasp complex concepts, adapt to new technologies, and deliver 
-      <span class="highlight">precise and efficient solutions</span>.  
-      My strengths include logical thinking, problem-solving, and converting ideas into impactful real-world implementations.
+      I am a <span class="about-highlight">highly analytical</span> and 
+      <span class="about-highlight">fast-learning</span> Electronics and Communication Engineer with strong expertise in 
+      <span class="about-highlight">VLSI</span>, 
+      <span class="about-highlight">Embedded Systems</span>, and 
+      <span class="about-highlight">IoT</span>.
+      <br><br>
+      I quickly grasp complex engineering concepts, adapt seamlessly to emerging technologies, and deliver precise, optimized, and efficient solutions.
+      <br><br>
+      Driven by logical thinking and structured problem-solving, I enjoy transforming innovative ideas into impactful real-world implementations. I possess a strong foundation in hardware–software integration, design optimization, and system-level thinking.
+      <br><br>
+      With a passion for continuous learning and technical excellence, I aim to design reliable, scalable, and performance-driven solutions that create measurable value in advanced electronic systems.
     </p>
   </div>
 </section>
@@ -63,7 +66,7 @@
       <p>B.E – ECE | CGPA: 8.9</p>
       <ul>
         <li>🏆 Department Topper – 1st Semester</li>
-        <li>🏆 Active member of IEEE, IETE & TechTantra</li>
+        <li>🏆 IEEE, IETE & TechTantra Member</li>
       </ul>
     </div>
   </div>
@@ -87,7 +90,7 @@
       <h3>Greaves Electric Mobility</h3>
       <ul>
         <li>EV homologation & regulatory validation</li>
-        <li>Worked on 2W and 3W electric vehicles</li>
+        <li>2W & 3W electric vehicle platforms</li>
       </ul>
     </div>
 
@@ -109,18 +112,18 @@
     <div class="project-card">
       <h3>ECG & Temperature Monitoring Device</h3>
       <ul>
-        <li>Designed a real-time health monitoring system</li>
-        <li>Measured ECG and body temperature accurately</li>
-        <li>Integrated IoT for cloud monitoring & alerts</li>
+        <li>Real-time health monitoring system</li>
+        <li>ECG & body temperature acquisition</li>
+        <li>IoT-based cloud alerts</li>
       </ul>
     </div>
 
     <div class="project-card">
       <h3>RFID-based Smart Vending Machine</h3>
       <ul>
-        <li>Developed cashless vending system using Arduino</li>
-        <li>RFID authentication for secure transactions</li>
-        <li>Automated inventory management</li>
+        <li>Cashless vending using Arduino</li>
+        <li>Secure RFID authentication</li>
+        <li>Automated inventory tracking</li>
       </ul>
     </div>
   </div>
@@ -131,8 +134,7 @@
   <div class="container">
     <h2>Achievements</h2>
     <ul>
-      <li>🏆 Broke Scott Flansburg’s record – 36 additions in 15 seconds</li>
-      <li>🏆 Recognized as Human Calculator (2021)</li>
+      <li>🏆 36 additions in 15 seconds – Human Calculator</li>
       <li>🏆 National Rural IT Quiz – TCS</li>
       <li>🏆 VTU Intercollegiate Chess Player</li>
     </ul>
@@ -146,7 +148,7 @@
     <ul>
       <li>✔ NPTEL – Physical Verification</li>
       <li>✔ RTL Linting & Verification</li>
-      <li>✔ Embedded Systems & IoT Training</li>
+      <li>✔ Embedded Systems & IoT</li>
     </ul>
   </div>
 </section>
@@ -156,9 +158,9 @@
   <div class="container">
     <h2>Hobbies & Interests</h2>
     <ul>
-      <li>Solving complex mathematical problems</li>
+      <li>Advanced mental mathematics</li>
       <li>Competitive chess</li>
-      <li>Reading scientific & mythological books</li>
+      <li>Scientific & mythological reading</li>
     </ul>
   </div>
 </section>
@@ -166,12 +168,19 @@
 <script>
 const slides = document.querySelectorAll(".slide");
 let i = 0;
+
 slides.forEach((s, x) => s.style.display = x === 0 ? "flex" : "none");
 
 document.addEventListener("keydown", e => {
   if (e.key === "Enter") {
     slides[i].style.display = "none";
     i = Math.min(i + 1, slides.length - 1);
+    slides[i].style.display = "flex";
+  }
+
+  if (e.key === "Backspace" || e.key === "ArrowUp") {
+    slides[i].style.display = "none";
+    i = Math.max(i - 1, 0);
     slides[i].style.display = "flex";
   }
 });
