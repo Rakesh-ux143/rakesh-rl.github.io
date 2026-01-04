@@ -23,13 +23,13 @@
     <h2>About Me</h2>
     <p class="about-text">
       I am a <span class="highlight">highly analytical</span> and 
-      <span class="highlight">fast-learning</span> Electronics and Communication Engineer with strong expertise in 
+      <span class="highlight">fast-learning</span> Electronics and Communication Engineer with expertise in 
       <span class="highlight">VLSI</span>, 
       <span class="highlight">Embedded Systems</span>, and 
-      <span class="highlight">IoT</span>.
-      I grasp complex concepts quickly, adapt to new technologies effortlessly, and deliver 
-      <span class="highlight">precise, efficient solutions</span>.
-      My strength lies in problem-solving, logical thinking, and converting ideas into impactful implementations.
+      <span class="highlight">IoT</span>.  
+      I quickly grasp complex concepts, adapt to new technologies, and deliver 
+      <span class="highlight">precise and efficient solutions</span>.  
+      My strengths include logical thinking, problem-solving, and converting ideas into impactful real-world implementations.
     </p>
   </div>
 </section>
@@ -44,7 +44,7 @@
       <p>SSLC – 90.08%</p>
       <ul>
         <li>🏆 School Topper & Best Student</li>
-        <li>🏆 Featured in Newspaper</li>
+        <li>🏆 Academic achievement featured in newspaper</li>
       </ul>
     </div>
 
@@ -53,16 +53,17 @@
       <p>PCMB – 98.04%</p>
       <ul>
         <li>🏆 Residential College Topper</li>
-        <li>🏆 100/100 in PCMK</li>
+        <li>🏆 100/100 in Physics, Chemistry, Maths, Kannada</li>
+        <li>🏆 Best Student Award</li>
       </ul>
     </div>
 
     <div class="edu-card">
       <h3>AMC Engineering College</h3>
-      <p>B.E ECE – CGPA 8.9</p>
+      <p>B.E – ECE | CGPA: 8.9</p>
       <ul>
-        <li>🏆 Department Topper – 1st Sem</li>
-        <li>🏆 IEEE, IETE, TechTantra</li>
+        <li>🏆 Department Topper – 1st Semester</li>
+        <li>🏆 Active member of IEEE, IETE & TechTantra</li>
       </ul>
     </div>
   </div>
@@ -76,25 +77,25 @@
     <div class="exp-card">
       <h3>Suprajit Engineering Ltd</h3>
       <ul>
-        <li>Embedded C firmware development</li>
-        <li>I2C, SPI, CAN protocols</li>
-        <li>Cluster & LCD integration</li>
+        <li>Embedded C firmware development & debugging</li>
+        <li>I2C, SPI & CAN protocol implementation</li>
+        <li>Instrument cluster & LCD module integration</li>
       </ul>
     </div>
 
     <div class="exp-card">
       <h3>Greaves Electric Mobility</h3>
       <ul>
-        <li>EV homologation & validation</li>
-        <li>2W & 3W regulatory support</li>
+        <li>EV homologation & regulatory validation</li>
+        <li>Worked on 2W and 3W electric vehicles</li>
       </ul>
     </div>
 
     <div class="exp-card">
       <h3>Bharat Electronics Limited</h3>
       <ul>
-        <li>RTL, Linting, Verification</li>
-        <li>CMOS & ASIC flow exposure</li>
+        <li>RTL coding, linting & verification</li>
+        <li>ASIC flow & CMOS circuit exposure</li>
       </ul>
     </div>
   </div>
@@ -106,14 +107,59 @@
     <h2>Projects</h2>
 
     <div class="project-card">
-      <h3>ECG & Temperature Monitor</h3>
-      <p>IoT-enabled health monitoring device with real-time alerts.</p>
+      <h3>ECG & Temperature Monitoring Device</h3>
+      <ul>
+        <li>Designed a real-time health monitoring system</li>
+        <li>Measured ECG and body temperature accurately</li>
+        <li>Integrated IoT for cloud monitoring & alerts</li>
+      </ul>
     </div>
 
     <div class="project-card">
-      <h3>RFID Vending Machine</h3>
-      <p>Secure cashless vending using Arduino & RFID.</p>
+      <h3>RFID-based Smart Vending Machine</h3>
+      <ul>
+        <li>Developed cashless vending system using Arduino</li>
+        <li>RFID authentication for secure transactions</li>
+        <li>Automated inventory management</li>
+      </ul>
     </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section class="slide achievements">
+  <div class="container">
+    <h2>Achievements</h2>
+    <ul>
+      <li>🏆 Broke Scott Flansburg’s record – 36 additions in 15 seconds</li>
+      <li>🏆 Recognized as Human Calculator (2021)</li>
+      <li>🏆 National Rural IT Quiz – TCS</li>
+      <li>🏆 VTU Intercollegiate Chess Player</li>
+    </ul>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section class="slide certifications">
+  <div class="container">
+    <h2>Certifications</h2>
+    <ul>
+      <li>✔ NPTEL – Physical Verification</li>
+      <li>✔ RTL Linting & Verification</li>
+      <li>✔ Embedded Systems & IoT Training</li>
+    </ul>
+  </div>
+</section>
+
+<!-- HOBBIES -->
+<section class="slide hobbies">
+  <div class="container">
+    <h2>Hobbies & Interests</h2>
+    <ul>
+      <li>Solving complex mathematical problems</li>
+      <li>Competitive chess</li>
+      <li>Reading scientific & mythological books</li>
+    </ul>
   </div>
 </section>
 
@@ -123,7 +169,7 @@ let i = 0;
 slides.forEach((s, x) => s.style.display = x === 0 ? "flex" : "none");
 
 document.addEventListener("keydown", e => {
-  if(e.key === "Enter") {
+  if (e.key === "Enter") {
     slides[i].style.display = "none";
     i = Math.min(i + 1, slides.length - 1);
     slides[i].style.display = "flex";
