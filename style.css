@@ -38,8 +38,8 @@ section {
 }
 
 .profile-pic {
-  width: 140px;
-  height: 140px;
+  width: 480px;
+  height: 480px;
   border-radius: 50%;
   border: 4px solid white;
   margin-bottom: 15px;
@@ -123,3 +123,4 @@ ul li {
 .nav-arrows button:active {
   transform: scale(0.9);
 }
+
