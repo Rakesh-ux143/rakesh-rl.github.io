@@ -28,21 +28,39 @@ body {
   text-align: center;
   padding: 80px 20px;
 }
-.hero-container .profile-pic {
-  width: 150px;
-  height: 150px;
-  border-radius: 50%;
-  border: 4px solid #fff;
-  margin-bottom: 20px;
+
+.hero-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
 }
+
+.hero-container .profile-pic {
+  width: 120px;              /* smaller default size */
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  margin-bottom: 20px;
+  object-fit: cover;         /* ensures the image fills the circle nicely */
+  transition: transform 0.3s; /* optional hover effect */
+}
+
+/* Optional hover effect */
+.hero-container .profile-pic:hover {
+  transform: scale(1.1);
+}
+
 #hero h1 {
-  font-size: 3rem;
+  font-size: 2.5rem;         /* slightly smaller */
   margin-bottom: 10px;
 }
+
 #hero p {
-  font-size: 1.2rem;
+  font-size: 1.1rem;
   margin-bottom: 15px;
 }
+
 .contact-links a {
   color: #fff;
   text-decoration: underline;
@@ -57,6 +75,7 @@ section h2 {
   margin-bottom: 20px;
   text-align: center;
 }
+
 section p, section ul {
   font-size: 1rem;
   margin-bottom: 15px;
@@ -69,6 +88,7 @@ section p, section ul {
   gap: 15px;
   justify-content: center;
 }
+
 .skill {
   background: #2575fc;
   color: #fff;
@@ -101,7 +121,14 @@ ul {
 /* Responsive */
 @media (max-width: 768px) {
   #hero h1 {
-    font-size: 2.2rem;
+    font-size: 2rem;
+  }
+  #hero p {
+    font-size: 1rem;
+  }
+  .hero-container .profile-pic {
+    width: 90px;
+    height: 90px;
   }
   .skill-grid {
     flex-direction: column;
