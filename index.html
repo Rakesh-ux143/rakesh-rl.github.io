@@ -169,25 +169,44 @@
 const slides = document.querySelectorAll(".slide");
 let i = 0;
 
-// show only first section initially
+// show only first slide
 slides.forEach((s, x) => s.style.display = x === 0 ? "flex" : "none");
 
-document.addEventListener("keydown", (e) => {
+function showSlide(newIndex) {
+  slides[i].style.display = "none";
+  i = Math.max(0, Math.min(newIndex, slides.length - 1));
+  slides[i].style.display = "flex";
+}
 
-  // NEXT SECTION
-  if (e.key === "Enter") {
-    slides[i].style.display = "none";
-    i = Math.min(i + 1, slides.length - 1);
-    slides[i].style.display = "flex";
+/* ===== KEYBOARD (DESKTOP) ===== */
+document.addEventListener("keydown", e => {
+  if (e.key === "Enter" || e.key === "ArrowDown") {
+    showSlide(i + 1);
   }
-
-  // PREVIOUS SECTION
   if (e.key === "Backspace" || e.key === "ArrowUp") {
-    slides[i].style.display = "none";
-    i = Math.max(i - 1, 0);
-    slides[i].style.display = "flex";
+    showSlide(i - 1);
   }
+});
 
+/* ===== TOUCH (MOBILE) ===== */
+let touchStartY = 0;
+
+document.addEventListener("touchstart", e => {
+  touchStartY = e.touches[0].clientY;
+});
+
+document.addEventListener("touchend", e => {
+  const touchEndY = e.changedTouches[0].clientY;
+  const diff = touchStartY - touchEndY;
+
+  if (diff > 50) {
+    // swipe up → next
+    showSlide(i + 1);
+  } else if (diff < -50) {
+    // swipe down → previous
+    showSlide(i - 1);
+  }
 });
 </script>
+
 
