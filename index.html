@@ -169,22 +169,25 @@
 const slides = document.querySelectorAll(".slide");
 let i = 0;
 
+// show only first section initially
 slides.forEach((s, x) => s.style.display = x === 0 ? "flex" : "none");
 
-document.addEventListener("keydown", e => {
+document.addEventListener("keydown", (e) => {
+
+  // NEXT SECTION
   if (e.key === "Enter") {
     slides[i].style.display = "none";
     i = Math.min(i + 1, slides.length - 1);
     slides[i].style.display = "flex";
   }
 
+  // PREVIOUS SECTION
   if (e.key === "Backspace" || e.key === "ArrowUp") {
     slides[i].style.display = "none";
     i = Math.max(i - 1, 0);
     slides[i].style.display = "flex";
   }
+
 });
 </script>
 
-</body>
-</html>
