@@ -167,46 +167,41 @@
 
 <script>
 const slides = document.querySelectorAll(".slide");
-let i = 0;
+let index = 0;
 
-// show only first slide
-slides.forEach((s, x) => s.style.display = x === 0 ? "flex" : "none");
-
-function showSlide(newIndex) {
-  slides[i].style.display = "none";
-  i = Math.max(0, Math.min(newIndex, slides.length - 1));
-  slides[i].style.display = "flex";
+function goToSlide(i) {
+  index = Math.max(0, Math.min(i, slides.length - 1));
+  slides[index].scrollIntoView({ behavior: "smooth" });
 }
 
-/* ===== KEYBOARD (DESKTOP) ===== */
+/* DESKTOP KEYS */
 document.addEventListener("keydown", e => {
   if (e.key === "Enter" || e.key === "ArrowDown") {
-    showSlide(i + 1);
+    goToSlide(index + 1);
   }
   if (e.key === "Backspace" || e.key === "ArrowUp") {
-    showSlide(i - 1);
+    goToSlide(index - 1);
   }
 });
 
-/* ===== TOUCH (MOBILE) ===== */
-let touchStartY = 0;
+/* MOBILE SWIPE */
+let startY = 0;
 
 document.addEventListener("touchstart", e => {
-  touchStartY = e.touches[0].clientY;
-});
+  startY = e.touches[0].clientY;
+}, { passive: true });
 
 document.addEventListener("touchend", e => {
-  const touchEndY = e.changedTouches[0].clientY;
-  const diff = touchStartY - touchEndY;
+  const endY = e.changedTouches[0].clientY;
+  const diff = startY - endY;
 
-  if (diff > 50) {
-    // swipe up → next
-    showSlide(i + 1);
-  } else if (diff < -50) {
-    // swipe down → previous
-    showSlide(i - 1);
+  if (diff > 60) {
+    goToSlide(index + 1); // swipe up
+  } else if (diff < -60) {
+    goToSlide(index - 1); // swipe down
   }
-});
+}, { passive: true });
 </script>
+
 
 
