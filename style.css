@@ -37,28 +37,37 @@ body {
 }
 
 .hero-container .profile-pic {
-  width: 120px;              /* smaller default size */
-  height: 120px;
+  width: 180px;              /* larger size */
+  height: 180px;
   border-radius: 50%;
-  border: 3px solid #fff;
+  border: 4px solid #fff;
   margin-bottom: 20px;
-  object-fit: cover;         /* ensures the image fills the circle nicely */
-  transition: transform 0.3s; /* optional hover effect */
+  object-fit: cover;
+  transition: transform 0.3s;
 }
 
 /* Optional hover effect */
 .hero-container .profile-pic:hover {
-  transform: scale(1.1);
+  transform: scale(1.05);
+}
+
+/* Highlight text */
+.hero-container .highlight {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #ffeb3b;        /* bright yellow */
+  margin: 10px 0;
+  text-shadow: 1px 1px 4px #000;
 }
 
 #hero h1 {
-  font-size: 2.5rem;         /* slightly smaller */
+  font-size: 2.8rem;
   margin-bottom: 10px;
 }
 
 #hero p {
-  font-size: 1.1rem;
-  margin-bottom: 15px;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
 }
 
 .contact-links a {
@@ -126,9 +135,12 @@ ul {
   #hero p {
     font-size: 1rem;
   }
+  .hero-container .highlight {
+    font-size: 1rem;
+  }
   .hero-container .profile-pic {
-    width: 90px;
-    height: 90px;
+    width: 120px;
+    height: 120px;
   }
   .skill-grid {
     flex-direction: column;
