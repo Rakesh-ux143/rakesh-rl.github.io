@@ -192,5 +192,29 @@
     </div>
   </section>
 
+  <!-- JS for scene-by-scene navigation -->
+  <script>
+    const sections = document.querySelectorAll("section");
+    let currentIndex = 0;
+
+    function scrollToSection(index) {
+      if (index >= 0 && index < sections.length) {
+        sections[index].scrollIntoView({ behavior: "smooth" });
+      }
+    }
+
+    document.addEventListener("keydown", function(event) {
+      if (event.key === "Enter" && !event.shiftKey) {
+        currentIndex++;
+        if (currentIndex >= sections.length) currentIndex = sections.length - 1;
+        scrollToSection(currentIndex);
+      } else if (event.key === "Enter" && event.shiftKey) {
+        currentIndex--;
+        if (currentIndex < 0) currentIndex = 0;
+        scrollToSection(currentIndex);
+      }
+    });
+  </script>
+
 </body>
 </html>
