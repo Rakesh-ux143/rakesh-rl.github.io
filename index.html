@@ -4,7 +4,43 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Rakesh R L | Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Reset & body */
+    * {margin:0; padding:0; box-sizing:border-box; font-family:'Arial',sans-serif;}
+    body {background:#f4f4f9; color:#333; overflow:hidden;}
+
+    /* Sections as slides */
+    section {width:100%; height:100vh; display:flex; justify-content:center; align-items:center; flex-direction:column; padding:40px; transition:opacity 0.6s;}
+
+    /* Hero */
+    #hero {background:linear-gradient(to right,#6a11cb,#2575fc); color:#fff;}
+    .hero-container {display:flex; flex-direction:column; align-items:center; justify-content:center;}
+    .hero-container .profile-pic {width:180px; height:180px; border-radius:50%; border:4px solid #fff; object-fit:cover; margin-bottom:20px; transition: transform 0.3s;}
+    .hero-container .profile-pic:hover {transform:scale(1.1);}
+    .hero-container h1 {color:#fff; font-size:2.8rem; margin-bottom:10px; text-align:center;}
+    .hero-container p {color:#fff; font-size:1.2rem; margin-bottom:10px; text-align:center;}
+    .hero-container .highlight {color:#ffeb3b; font-weight:bold; text-shadow:1px 1px 4px #000; margin:10px 0; font-size:1.3rem;}
+
+    /* Section headings */
+    .container h2 {font-size:2rem; color:#2575fc; margin-bottom:20px; text-align:center;}
+
+    /* Skills */
+    .skill-grid {display:flex; flex-wrap:wrap; gap:15px; justify-content:center;}
+    .skill {background:#2575fc; color:#fff; padding:12px 20px; border-radius:10px; font-weight:bold; text-align:center;}
+
+    /* Cards */
+    .edu-card, .exp-card, .project-card {background:#fff; padding:20px; margin:15px 0; border-radius:10px; box-shadow:0px 4px 6px rgba(0,0,0,0.1);}
+    ul {list-style:none; padding-left:0;}
+    ul li {margin-bottom:10px; font-weight:bold; font-size:1rem;}
+
+    /* Responsive */
+    @media(max-width:768px){
+      .hero-container .profile-pic{width:120px;height:120px;}
+      .hero-container h1{font-size:2rem;}
+      .hero-container p{font-size:1rem;}
+      .skill-grid{flex-direction:column; align-items:center;}
+    }
+  </style>
 </head>
 <body>
 
@@ -17,198 +53,5 @@
       <p class="highlight">⚡ Human Calculator ⚡</p>
       <div class="contact-links">
         <a href="mailto:rakesh508@gmail.com">rakesh508@gmail.com</a> |
-        <a href="https://tinyurl.com/RAKESH-LINKEDIN" target="_blank">LinkedIn</a> |
-        <a href="https://github.com/Rakesh-ux143" target="_blank">GitHub</a>
-      </div>
-    </div>
-  </section>
+        <a href="https://tinyurl.com/R
 
-  <!-- Scene 2: About Me -->
-  <section id="about" class="slide">
-    <div class="container">
-      <h2>About Me</h2>
-      <p>
-        I am a passionate and result-oriented Electronics and Communication Engineer with expertise in **VLSI design, Embedded Systems, and IoT development**. I thrive on solving complex engineering challenges, designing efficient systems, and delivering high-impact projects. My journey spans **firmware development, EV system validation, and advanced VLSI verification**, with achievements recognized at national and institutional levels. I am committed to continuous learning, innovation, and making meaningful contributions to cutting-edge technology teams.
-      </p>
-    </div>
-  </section>
-
-  <!-- Scene 3: Education -->
-  <section id="education" class="slide">
-    <div class="container">
-      <h2>Education</h2>
-
-      <div class="edu-card" style="background:#ffebee;">
-        <h3>MDR School (2018 – 2019)</h3>
-        <p>SSLC | Percentage: 90.08%</p>
-        <ul>
-          <li>School Topper & Best Student 🏆</li>
-          <li>Featured in newspaper for academic excellence 🏆</li>
-        </ul>
-      </div>
-
-      <div class="edu-card" style="background:#e3f2fd;">
-        <h3>MDR PU Science College (2019 – 2021)</h3>
-        <p>PCMB | Percentage: 98.04%</p>
-        <ul>
-          <li>College Topper across all residential colleges 🏆</li>
-          <li>Scored 100/100 in Physics, Chemistry, Maths, Kannada 🏆</li>
-          <li>Awarded Best Student for consistent excellence 🏆</li>
-        </ul>
-      </div>
-
-      <div class="edu-card" style="background:#e8f5e9;">
-        <h3>AMC Engineering College (2021 – 2025)</h3>
-        <p>B.E. – Electronics and Communication Engineering | CGPA: 8.9</p>
-        <ul>
-          <li>2nd rank in 1st semester, Department Topper 🏆</li>
-          <li>Collaborated in IEEE, IETE, and TechTantra clubs 🏆</li>
-        </ul>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- Scene 4: Skills -->
-  <section id="skills" class="slide">
-    <div class="container">
-      <h2>Skills</h2>
-      <div class="skill-grid">
-        <div class="skill">VLSI & CMOS Basics</div>
-        <div class="skill">Verilog & RTL Design</div>
-        <div class="skill">ASIC Flows & LTSpice</div>
-        <div class="skill">Embedded C & Firmware</div>
-        <div class="skill">I2C, SPI, CAN Protocols</div>
-        <div class="skill">Arduino & Hardware Interfacing</div>
-        <div class="skill">Python, Excel, Word, PowerPoint</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Scene 5: Work Experience -->
-  <section id="experience" class="slide">
-    <div class="container">
-      <h2>Work Experience</h2>
-
-      <div class="exp-card" style="background:#fff3e0;">
-        <h3>Suprajit Engineering Ltd (06/2025 – 12/2025)</h3>
-        <h4>Embedded Software Developer</h4>
-        <ul>
-          <li>Developed and tested firmware using C5+ with CCRL compiler and E2 Lite debugger 🏆</li>
-          <li>Implemented I2C and SPI communication protocols with advanced LCD modules 🏆</li>
-          <li>Optimized Embedded C code for performance and debugging efficiency 🏆</li>
-          <li>Contributed to CAN protocol-based cluster development 🏆</li>
-        </ul>
-      </div>
-
-      <div class="exp-card" style="background:#f3e5f5;">
-        <h3>Greaves Electric Mobility Ltd (01/2025 – 04/2025)</h3>
-        <h4>Homologation & Regulation Trainee</h4>
-        <ul>
-          <li>Coordinated cross-functional teams for 2W and 3W EV validation 🏆</li>
-          <li>Assisted in certification and regulatory documentation 🏆</li>
-          <li>Supported homologation of EV models including Reo, XYB, and ElecTracty 🏆</li>
-        </ul>
-      </div>
-
-      <div class="exp-card" style="background:#e0f7fa;">
-        <h3>Bharat Electronics Limited (10/2024 – 01/2025)</h3>
-        <h4>SoC and MMIC – VLSI Intern</h4>
-        <ul>
-          <li>Trained on Synopsys tools for RTL coding, linting, and verification 🏆</li>
-          <li>Designed & simulated analog and digital circuits including 180nm CMOS inverter 🏆</li>
-          <li>Exposure to ASIC flow: synthesis, simulation, timing, DRC 🏆</li>
-        </ul>
-      </div>
-
-      <div class="exp-card" style="background:#fffde7;">
-        <h3>Take It Smart (OPC) Pvt. Ltd (10/2023 – 11/2023)</h3>
-        <h4>Embedded Systems & IoT Intern</h4>
-        <ul>
-          <li>Developed IoT and embedded system modules with real-time sensors 🏆</li>
-          <li>Firmware development and debugging using Embedded C 🏆</li>
-        </ul>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- Scene 6: Projects -->
-  <section id="projects" class="slide">
-    <div class="container">
-      <h2>Projects</h2>
-
-      <div class="project-card" style="background:#e3f2fd;">
-        <h3>Home-use ECG & Temperature Monitoring Device (ArduTron 2023)</h3>
-        <p>
-          Developed a wearable device to monitor ECG and body temperature in real-time. Integrated with IoT cloud platform for live tracking and alerts. Achieved ~90% measurement accuracy and user-friendly interface for health monitoring.
-        </p>
-      </div>
-
-      <div class="project-card" style="background:#fff3e0;">
-        <h3>RFID-based Arduino Vending Machine</h3>
-        <p>
-          Built a cashless vending system using Arduino and RFID technology. The system ensures secure transactions, tracks inventory automatically, and provides a fast, reliable, and fully functional vending experience.
-        </p>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- Scene 7: Achievements -->
-  <section id="achievements" class="slide">
-    <div class="container">
-      <h2>Achievements</h2>
-      <ul>
-        <li>🏆 Broke Scott Flansburg's record: 36 additions in 15 seconds</li>
-        <li>🏆 Recognized as a Human Calculator for exceptional mental math skills (2021)</li>
-        <li>🏆 National Rural IT Quiz participant by TCS & Dept. of IT</li>
-        <li>🏆 2nd place in AGATHA QUIZZET Math Competition</li>
-        <li>🏆 Represented college in VTU intercollegiate chess competition</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- Scene 8: Hobbies & Interests -->
-  <section id="hobbies" class="slide">
-    <div class="container">
-      <h2>Hobbies & Interests</h2>
-      <p>Solving complex mathematical problems, playing chess competitively, and reading mythological & scientific literature.</p>
-    </div>
-  </section>
-
-  <!-- Scene 9: References -->
-  <section id="references" class="slide">
-    <div class="container">
-      <h2>References</h2>
-      <p>Available upon request.</p>
-    </div>
-  </section>
-
-  <!-- JS: slide navigation -->
-  <script>
-    const slides = document.querySelectorAll('.slide');
-    let index = 0;
-
-    function showSlide(i) {
-      slides.forEach((slide, s) => {
-        slide.style.display = s === i ? 'flex' : 'none';
-      });
-    }
-
-    // Initialize first slide
-    showSlide(index);
-
-    document.addEventListener('keydown', (e) => {
-      if (e.key === "Enter" && !e.shiftKey) {
-        index = Math.min(index + 1, slides.length - 1);
-        showSlide(index);
-      } else if (e.key === "Enter" && e.shiftKey) {
-        index = Math.max(index - 1, 0);
-        showSlide(index);
-      }
-    });
-  </script>
-
-</body>
-</html>
