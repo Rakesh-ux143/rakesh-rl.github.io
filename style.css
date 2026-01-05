@@ -153,5 +153,26 @@ section::-webkit-scrollbar-thumb {
   background-color: rgba(255,255,255,0.3);
   border-radius: 4px;
 }
+/* =========================
+   MOBILE: CENTER ALL SECTIONS
+   ========================= */
+@media (max-width: 768px) {
+
+  section {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;   /* vertical center */
+    align-items: center;       /* horizontal center */
+    padding: 20px;
+  }
+
+  .container,
+  .hero-container {
+    width: 100%;
+    text-align: center;
+  }
+
+}
+
 
 
