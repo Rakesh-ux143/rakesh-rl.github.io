@@ -29,11 +29,17 @@
       <span class="about-highlight">Embedded Systems</span>, and 
       <span class="about-highlight">IoT</span>.
       <br><br>
-      I quickly grasp complex engineering concepts, adapt seamlessly to emerging technologies, and deliver precise, optimized, and efficient solutions.
+      I quickly grasp <span class="about-highlight">complex engineering concepts</span>, adapt seamlessly to 
+      <span class="about-highlight">emerging technologies</span>, and deliver 
+      <span class="about-highlight">precise, optimized, and efficient solutions</span>.
       <br><br>
-      Driven by logical thinking and structured problem-solving, I enjoy transforming innovative ideas into impactful real-world implementations.
+      Driven by <span class="about-highlight">logical thinking</span> and 
+      <span class="about-highlight">structured problem-solving</span>, I enjoy transforming 
+      <span class="about-highlight">innovative ideas</span> into impactful real-world implementations.
       <br><br>
-      With a passion for continuous learning and technical excellence, I aim to design reliable, scalable, and performance-driven solutions.
+      With a passion for <span class="about-highlight">continuous learning</span> and 
+      <span class="about-highlight">technical excellence</span>, I aim to design 
+      <span class="about-highlight">reliable, scalable, and performance-driven solutions</span>.
     </p>
   </div>
 </section>
@@ -43,7 +49,6 @@
   <div class="container">
     <h2>Education</h2>
 
-    <!-- MDR School Card -->
     <div class="edu-card">
       <h3>MDR School</h3>
       <p><strong>Secondary School Leaving Certificate (SSLC)</strong> — <strong>90.08%</strong></p>
@@ -54,7 +59,6 @@
       </ul>
     </div>
 
-    <!-- MDR PU Science College Card -->
     <div class="edu-card">
       <h3>MDR PU Science College</h3>
       <p><strong>Pre-University (PCMB)</strong> — <strong>98.04%</strong></p>
@@ -65,7 +69,6 @@
       </ul>
     </div>
 
-    <!-- AMC Engineering College Card -->
     <div class="edu-card">
       <h3>AMC Engineering College</h3>
       <p><strong>B.E. in Electronics & Communication Engineering</strong> | <strong>CGPA: 8.9</strong></p>
@@ -75,7 +78,6 @@
         <li>💡 Strong foundation in VLSI, Embedded Systems & ESD</li>
       </ul>
     </div>
-
   </div>
 </section>
 
@@ -84,7 +86,6 @@
   <div class="container">
     <h2>Experience</h2>
 
-    <!-- Suprajit Engineering Ltd Card -->
     <div class="exp-card">
       <h3>Suprajit Engineering Ltd</h3>
       <ul>
@@ -94,7 +95,6 @@
       </ul>
     </div>
 
-    <!-- Greaves Electric Mobility Card -->
     <div class="exp-card">
       <h3>Greaves Electric Mobility</h3>
       <ul>
@@ -104,7 +104,6 @@
       </ul>
     </div>
 
-    <!-- Bharat Electronics Limited Card -->
     <div class="exp-card">
       <h3>Bharat Electronics Limited</h3>
       <ul>
@@ -113,7 +112,6 @@
         <li>🏆 RTL verification, debugging, and SoC design methodology</li>
       </ul>
     </div>
-
   </div>
 </section>
 
@@ -122,7 +120,6 @@
   <div class="container">
     <h2>Projects</h2>
 
-    <!-- ECG & Temperature Monitoring -->
     <div class="project-card">
       <h3>IoT ECG & Temperature Monitoring System</h3>
       <ul>
@@ -133,7 +130,6 @@
       </ul>
     </div>
 
-    <!-- RFID Smart Vending Machine -->
     <div class="project-card">
       <h3>RFID-Based Smart Vending Machine (SmartVend)</h3>
       <ul>
@@ -143,7 +139,6 @@
         <li>📡 Inventory tracking and sales data communication to remote server</li>
       </ul>
     </div>
-
   </div>
 </section>
 
@@ -194,7 +189,14 @@
   </div>
 </section>
 
-  <script>
+
+<!-- MOBILE NAV BUTTONS -->
+<div class="nav-arrows">
+  <button id="upBtn">↑</button>
+  <button id="downBtn">↓</button>
+</div>
+
+<script>
 const slides = document.querySelectorAll(".slide");
 let index = 0;
 
@@ -203,32 +205,24 @@ function goTo(i) {
   slides[index].scrollIntoView({ behavior: "smooth" });
 }
 
-// Button navigation
-document.getElementById("downBtn").addEventListener("click", () => {
-  goTo(index + 1);
-});
+document.getElementById("downBtn").onclick = () => goTo(index + 1);
+document.getElementById("upBtn").onclick = () => goTo(index - 1);
 
-document.getElementById("upBtn").addEventListener("click", () => {
-  goTo(index - 1);
-});
-
-// Keyboard navigation
-document.addEventListener("keydown", (event) => {
-  switch (event.key) {
-    case "ArrowDown":
-    case "Enter":
-      event.preventDefault();
-      goTo(index + 1);
-      break;
-
-    case "ArrowUp":
-    case "Backspace":
-      event.preventDefault();
-      goTo(index - 1);
-      break;
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Enter" || e.key === "ArrowDown") {
+    e.preventDefault();
+    goTo(index + 1);
+  }
+  if (e.key === "Backspace" || e.key === "ArrowUp") {
+    e.preventDefault();
+    goTo(index - 1);
   }
 });
 </script>
+
+</body>
+</html>
+
 
 
 
