@@ -117,38 +117,50 @@
   </div>
 </section>
 
-
-
 <!-- PROJECTS -->
 <section class="slide projects">
   <div class="container">
     <h2>Projects</h2>
 
+    <!-- ECG & Temperature Monitoring -->
     <div class="project-card">
-      <h3>ECG & Temperature Monitoring</h3>
+      <h3>IoT ECG & Temperature Monitoring System</h3>
       <ul>
-        <li>Real-time monitoring</li>
-        <li>IoT cloud alerts</li>
+        <li>📊 Real-time ECG waveform plotting and body temperature monitoring</li>
+        <li>🌡️ AD8232 ECG module and LM35 sensor interfaced with Arduino UNO</li>
+        <li>📟 I²C LCD for temperature display and buzzer alert for abnormal heart rate</li>
+        <li>☁️ ESP8266 enables IoT-based cloud monitoring and alerts</li>
       </ul>
     </div>
 
+    <!-- RFID Smart Vending Machine -->
     <div class="project-card">
-      <h3>RFID Smart Vending Machine</h3>
+      <h3>RFID-Based Smart Vending Machine (SmartVend)</h3>
       <ul>
-        <li>Cashless system</li>
-        <li>Inventory automation</li>
+        <li>🏷️ RFID reader reads product data such as price and availability</li>
+        <li>🔁 SPI & I²C used for communication between RFID, display, and controller</li>
+        <li>📟 Display and keypad provide user-friendly product selection</li>
+        <li>📡 Inventory tracking and sales data communication to remote server</li>
       </ul>
     </div>
+
   </div>
 </section>
+
 
 <!-- ACHIEVEMENTS -->
 <section class="slide achievements">
   <div class="container">
-    <h2>Achievements</h2>
+    <h2>Achievements & Extracurricular Excellence</h2>
     <ul>
-      <li>🏆 Human Calculator – 36 additions in 15 seconds</li>
-      <li>🏆 National Rural IT Quiz – TCS</li>
+      <li>🏆 Human Calculator – 36 additions in 15 seconds (record-level performance)</li>
+      <li>🏆 Participant, National Rural IT Quiz – TCS & Govt. of Karnataka (2018)</li>
+      <li>🏆 Best Student & Academic Topper – SSLC (2019) and PUC (2021)</li>
+      <li>🏆 2nd Place – AGATHA QUIZZET Mathematics Competition</li>
+      <li>🏆 Secured 132nd Rank – Morarji Desai Entrance Examination (2013)</li>
+      <li>♟️ Represented college in VTU Intercollegiate Chess (Bengaluru Division)</li>
+      <li>🎭 Best Director – School-level stage drama productions</li>
+      <li>🏅 Active participation in Cricket, Volleyball, Chess, Kabaddi & Kho-Kho</li>
     </ul>
   </div>
 </section>
@@ -158,8 +170,13 @@
   <div class="container">
     <h2>Certifications</h2>
     <ul>
-      <li>✔ NPTEL – Physical Verification</li>
-      <li>✔ RTL Verification</li>
+      <li>✔ Coursera – Python, C Programming Fundamentals & Basic Electronics (2021)</li>
+      <li>✔ NPTEL – Data Structures & Algorithms Using Java (2023)</li>
+      <li>✔ Simplilearn – C Programming for Core Programming Skills (2025)</li>
+      <li>✔ Simplilearn – VLSI Fundamentals & Design Concepts (2025)</li>
+      <li>✔ NIELIT Calicut – VLSI Design & Verification Certification (2025)</li>
+      <li>✔ ChipExpert Workshop – Hands-on VLSI & Semiconductor Fundamentals (2025)</li>
+      <li>✔ Infosys Springboard – VLSI Chip Design & Verilog Programming (2025)</li>
     </ul>
   </div>
 </section>
@@ -169,19 +186,15 @@
   <div class="container">
     <h2>Hobbies & Interests</h2>
     <ul>
-      <li>Mental mathematics</li>
-      <li>Chess</li>
+      <li>🧮 Solving mental mathematics and logical problem-solving challenges</li>
+      <li>♟️ Playing chess to enhance strategic and analytical thinking</li>
+      <li>📖 Studying mythological stories for cultural and philosophical insights</li>
+      <li>⚽ Participating in indoor and outdoor sports for teamwork and fitness</li>
     </ul>
   </div>
 </section>
 
-<!-- NAVIGATION ARROWS -->
-<div class="nav-arrows">
-  <button id="upBtn">⬆️</button>
-  <button id="downBtn">⬇️</button>
-</div>
-
-<script>
+  <script>
 const slides = document.querySelectorAll(".slide");
 let index = 0;
 
@@ -190,6 +203,7 @@ function goTo(i) {
   slides[index].scrollIntoView({ behavior: "smooth" });
 }
 
+// Button navigation
 document.getElementById("downBtn").addEventListener("click", () => {
   goTo(index + 1);
 });
@@ -197,10 +211,25 @@ document.getElementById("downBtn").addEventListener("click", () => {
 document.getElementById("upBtn").addEventListener("click", () => {
   goTo(index - 1);
 });
+
+// Keyboard navigation
+document.addEventListener("keydown", (event) => {
+  switch (event.key) {
+    case "ArrowDown":
+    case "Enter":
+      event.preventDefault();
+      goTo(index + 1);
+      break;
+
+    case "ArrowUp":
+    case "Backspace":
+      event.preventDefault();
+      goTo(index - 1);
+      break;
+  }
+});
 </script>
 
-</body>
-</html>
 
 
 
